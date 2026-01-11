@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <base href="$FLUTTER_BASE_HREF">
+    <meta charset="UTF-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="description" content="عملتي - حاسبة العملة السورية">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="عملتي">
+    <link rel="apple-touch-icon" href="icons/Icon-192.png">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>عملتي</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" type="text/css" href="splash/style.css">
+    <meta name="theme-color" content="#428177">
+    <script>
+      window.addEventListener('flutter-first-frame', function () {
+        document.getElementById('splash').remove();
+      });
+    </script>
+</head>
+<body>
+    <div id="splash">
+        <svg viewBox="0 0 540 720" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <rect fill="#428177" width="540" height="720"></rect>
+            <image x="90" y="236" width="360" height="248" xlink:href="splash/img/light_background.png"></image>
+        </svg>
+    </div>
+    <script src="flutter.js" defer></script>
+</body>
+</html>
